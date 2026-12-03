@@ -1,6 +1,15 @@
 # Customer Review Sentiment Analysis Using BERT
 
 An NLP-based sentiment analysis application that classifies customer reviews into **Positive, Negative, and Neutral** categories using a fine-tuned BERT model.
+Project links
+1. Hugging Face Model:
+https://huggingface.co/laharibathala/customer-review-sentiment-bert
+
+2. Hugging Face:
+https://huggingface.co/
+
+3. Streamlit Live Deployment:
+https://share.streamlit.io/
 
 ## Project Overview
 
